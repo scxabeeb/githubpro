@@ -1,0 +1,8 @@
+{
+  "name": "githubpro",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir -p public && cp -r build/web/* public/ 2>/dev/null || echo 'Using pre-built web files'"
+  },
+  "devDependencies": {}
+}
